@@ -4,11 +4,6 @@
 # Date: November 26, 2026
 
 
-# Name: MARK JOSHUA VEROSIL
-# Section: IV-BSIT A
-# Activity: P1 - Student Grade Calculator
-# Date: November 24, 2026
-
 grades = []   # GLOBAL variable: the list of grades
 
 
