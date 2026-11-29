@@ -8,7 +8,7 @@ from student_utils import get_status          # style 2: import one name only
 from datetime import datetime                 # built-in module
 
 grades = []
-total_subjects = int(input("How many grades? "))
+total_subjects = int(input("How many subjects? "))
 
 for subject_no in range(total_subjects):
     score = float(input("Grade " + str(subject_no + 1) + ": "))
