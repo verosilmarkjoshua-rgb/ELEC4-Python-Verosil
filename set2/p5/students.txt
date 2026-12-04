@@ -1,5 +1,5 @@
 1001|Edmund Gonzales|BSIT-IV-A|98.0
 1002|Nathan Dela Cruz|BSN-IV-A|94.0
-1003|Marvin Quirino|BSE-III-B|96.0
+1003|Zed Shadow|BSE-III-B|96.0
 1004|Jayce Lopez|BSIT-IV-B|90.0
 1005|Ahri Ionia|BSA-IV-A|99.0
