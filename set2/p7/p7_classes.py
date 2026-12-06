@@ -96,7 +96,7 @@ def main():
 
     # Update one student's information and grade
     print("\n===== UPDATING STUDENT =====")
-    student2.update_info("Maria Santos", "BSIT - IV-A")
+    student2.update_info("Ezreal Santos", "BSIT - IV-A")
     student2.set_grade(95)
 
     # Try an invalid grade to show the validation
