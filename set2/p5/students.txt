@@ -3,4 +3,4 @@
 1003|Zed Shadow|BSE-III-B|96.0
 1004|Jayce Lopez|BSIT-IV-B|90.0
 1005|Ahri Ionia|BSA-IV-A|99.0
-1006|Mark James Verosil|BSIT-IV-A|98.0
+
